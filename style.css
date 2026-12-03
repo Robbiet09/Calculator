@@ -82,13 +82,31 @@ body {
 } 
 
 .screen{
+
+    /* Layout */
     grid-column: 1 / -1;
-    background-color:#788DC7;
     width: 100%;
     height: 11.25vh;
     margin-bottom: 1.8vh;
-    border-radius: 1.5vh;
+
+    /* Style */ 
+    background-color:#788DC7;
     border: 2px solid #000000;
+    border-radius: 1.5vh;
+
+    /* Text Position */
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 1.5vh;
+
+    /* Text Style */
+    font-family: "DSEG7", monospace;
+    font-size: 6vh;
+    color: #1a1a1a;
+    overflow: hidden;
+    white-space: nowrap;
+    
 }
 
 .button-clear {
